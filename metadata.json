@@ -1,0 +1,6 @@
+{
+  "name": "Consolas de Videojuegos",
+  "description": "Un museo interactivo de consolas de videojuegos. Explora su historia, especificaciones técnicas, compara modelos y pon a prueba tus conocimientos con una trivia retro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
